@@ -1,0 +1,29 @@
+{
+  "name": "haxtheweb-commons",
+  "private": true,
+  "description": "HAX Commons: Kits the HAX community shares, sent in by pull request and reviewed by a person",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haxtheweb/commons.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node scripts/check.mjs && node --test tests/*.test.mjs",
+    "kits": "node scripts/validate-kits.mjs",
+    "lint": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@haxtheweb/create": "26.12.2",
+    "@haxtheweb/haxcms-plugin-spec": "github:haxtheweb/haxcms-plugins#19244ee359ea7a79a51031a330cbc507d7676e9a",
+    "@haxtheweb/kit-schema": "26.12.2",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "js-yaml": "4.3.2",
+    "prettier": "3.6.2"
+  }
+}

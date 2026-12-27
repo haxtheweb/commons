@@ -1,0 +1,23 @@
+{
+  "kitSupplier": 1,
+  "identity": {
+    "name": "HAX Commons",
+    "machineName": "commons.hax.cloud",
+    "description": "Kits the HAX community shares. Each one is sent in as a pull request, checked, and reviewed by a person before it is listed.",
+    "icon": null,
+    "owner": "HAX The Web",
+    "author": null,
+    "url": "https://commons.hax.cloud/",
+    "source": "https://github.com/haxtheweb/commons",
+    "terms": null,
+    "privacy": null,
+    "plans": null
+  },
+  "capabilities": {
+    "buildsInBrowser": { "available": false },
+    "customCode": { "available": false },
+    "plugins": { "available": true },
+    "choices": { "available": true }
+  },
+  "cost": "free"
+}
