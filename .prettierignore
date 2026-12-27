@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+# submissions and the example Kit are checked by the Kit checks, not for formatting
+kits/*/
+plugins/*/
+themes/*/
+waypoints/*/
+tests/fixtures/
